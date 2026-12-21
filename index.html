@@ -7,6 +7,19 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .level-dropdown { position: relative; display: inline-block; }
+    .level-menu { display: none; position: absolute; top: 100%; left: 0; z-index: 1000; min-width: 210px;
+      max-height: 70vh; overflow-y: auto; background: #fff; border: 1px solid #e6c65c; border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,.15); padding: 6px 0; text-align: left; }
+    .level-menu.open { display: block; }
+    .level-menu span { display: block; padding: 8px 16px 2px; font-size: 13px; color: #8a6d00; }
+    .nav-links .level-menu a { display: block; margin: 0; padding: 7px 24px; color: #333; cursor: pointer; white-space: nowrap; }
+    .nav-links .level-menu a:hover { background: #fff6d5; }
+    .level-page { display: none; max-width: 700px; margin: 30px auto; padding: 0 16px; min-height: 40vh; }
+    .level-page h2 { text-align: center; }
+    .level-page ul { line-height: 2; }
+  </style>
 </head>
 <body>
 
@@ -20,6 +33,29 @@
         <a onclick="showTab('home')">Home</a>
         <a onclick="showTab('booking')">Programes</a>
         <a onclick="showTab('teachers')">Photos</a>
+        <div class="level-dropdown">
+          <a onclick="toggleLevelMenu(event)">Levels ▾</a>
+          <div class="level-menu" id="level-menu">
+            <span>学前 Kindergarten</span>
+            <a onclick="showLevel('k1')">K1</a>
+            <a onclick="showLevel('k2')">K2</a>
+            <span>小学 Primary</span>
+            <a onclick="showLevel('p1')">Primary 1</a>
+            <a onclick="showLevel('p2')">Primary 2</a>
+            <a onclick="showLevel('p3')">Primary 3</a>
+            <a onclick="showLevel('p4')">Primary 4</a>
+            <a onclick="showLevel('p5')">Primary 5</a>
+            <a onclick="showLevel('p6')">Primary 6</a>
+            <span>中学 Secondary</span>
+            <a onclick="showLevel('s1')">Secondary 1</a>
+            <a onclick="showLevel('s2')">Secondary 2</a>
+            <a onclick="showLevel('s3')">Secondary 3</a>
+            <a onclick="showLevel('s4')">Secondary 4</a>
+            <span>初级学院 Junior College</span>
+            <a onclick="showLevel('jc1')">JC1</a>
+            <a onclick="showLevel('jc2')">JC2</a>
+          </div>
+        </div>
       </nav>
     </div>
   </header>
@@ -119,6 +155,138 @@
     </div>
   </section>
 
+  
+
+  <!-- LEVELS TAB -->
+  <section class="tab" id="tab-levels">
+
+    <div class="level-page" id="level-k1">
+      <h2>K1</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-k2">
+      <h2>K2</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-p1">
+      <h2>Primary 1</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-p2">
+      <h2>Primary 2</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-p3">
+      <h2>Primary 3</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-p4">
+      <h2>Primary 4</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-p5">
+      <h2>Primary 5</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-p6">
+      <h2>Primary 6</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-s1">
+      <h2>Secondary 1</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-s2">
+      <h2>Secondary 2</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-s3">
+      <h2>Secondary 3</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-s4">
+      <h2>Secondary 4</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-jc1">
+      <h2>JC1</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+
+    <div class="level-page" id="level-jc2">
+      <h2>JC2</h2>
+      <ul>
+        <li>课程内容 1</li>
+        <li>课程内容 2</li>
+        <li>课程内容 3</li>
+      </ul>
+    </div>
+  </section>
+
   <!-- FOOTER -->
   <footer class="footer">
     <div class="footer-content">
@@ -148,5 +316,24 @@
   </footer>
 
   <script src="script.js"></script>
+  <script>
+    function toggleLevelMenu(event) {
+      event.stopPropagation();
+      document.getElementById('level-menu').classList.toggle('open');
+    }
+
+    function showLevel(key) {
+      showTab('levels');
+      document.querySelectorAll('.level-page').forEach(function (page) {
+        page.style.display = page.id === 'level-' + key ? 'block' : 'none';
+      });
+      window.scrollTo(0, 0);
+    }
+
+    // Close the menu after a choice or a click elsewhere
+    document.addEventListener('click', function () {
+      document.getElementById('level-menu').classList.remove('open');
+    });
+  </script>
 </body>
 </html>
